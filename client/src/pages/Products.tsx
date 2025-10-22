@@ -34,10 +34,12 @@ export default function Products() {
                 {products.length} premium edible oils available
               </p>
             </div>
-            <Button variant="outline" className="gap-2" data-testid="button-download-catalog">
-              <Download className="w-4 h-4" />
-              <span className="hidden sm:inline">Download Full Catalog</span>
-              <span className="sm:hidden">Catalog</span>
+            <Button variant="outline" className="gap-2" data-testid="button-download-catalog" asChild>
+              <a href="/api/catalog/download" download>
+                <Download className="w-4 h-4" />
+                <span className="hidden sm:inline">Download Full Catalog</span>
+                <span className="sm:hidden">Catalog</span>
+              </a>
             </Button>
           </div>
 

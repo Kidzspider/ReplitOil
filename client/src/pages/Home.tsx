@@ -62,9 +62,12 @@ export default function Home() {
                 variant="outline" 
                 className="gap-2 bg-background/10 backdrop-blur-sm border-white/30 text-white hover:bg-background/20"
                 data-testid="button-hero-catalog"
+                asChild
               >
-                <Download className="w-5 h-5" />
-                Download Catalog
+                <a href="/api/catalog/download" download>
+                  <Download className="w-5 h-5" />
+                  Download Catalog
+                </a>
               </Button>
             </div>
 

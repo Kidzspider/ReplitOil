@@ -22,13 +22,14 @@ import {
   MapPin, 
   Clock,
   MessageSquare,
-  CheckCircle
+  CheckCircle,
+  AlertCircle
 } from "lucide-react";
+import { useMutation } from "@tanstack/react-query";
+import { apiRequest } from "@/lib/queryClient";
 
 export default function Contact() {
   const [selectedProducts, setSelectedProducts] = useState<string[]>([]);
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const [isSuccess, setIsSuccess] = useState(false);
 
   const {
     register,
@@ -44,6 +45,21 @@ export default function Contact() {
     },
   });
 
+  const mutation = useMutation({
+    mutationFn: async (data: InsertQuoteRequest) => {
+      return await apiRequest("/api/quote-requests", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data),
+      });
+    },
+    onSuccess: () => {
+      reset();
+      setSelectedProducts([]);
+      setTimeout(() => mutation.reset(), 5000);
+    },
+  });
+
   const toggleProduct = (productId: string) => {
     const newSelection = selectedProducts.includes(productId)
       ? selectedProducts.filter(id => id !== productId)
@@ -54,18 +70,7 @@ export default function Contact() {
   };
 
   const onSubmit = async (data: InsertQuoteRequest) => {
-    setIsSubmitting(true);
-    // Will be implemented in backend phase
-    console.log("Quote request:", data);
-    
-    setTimeout(() => {
-      setIsSubmitting(false);
-      setIsSuccess(true);
-      reset();
-      setSelectedProducts([]);
-      
-      setTimeout(() => setIsSuccess(false), 5000);
-    }, 1500);
+    mutation.mutate(data);
   };
 
   return (
@@ -97,13 +102,26 @@ export default function Contact() {
                   <CardTitle className="text-2xl">Request a Quote</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  {isSuccess && (
+                  {mutation.isSuccess && (
                     <div className="mb-6 p-4 bg-primary/10 border border-primary/20 rounded-md flex items-start gap-3">
                       <CheckCircle className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
                       <div>
                         <p className="font-semibold text-primary">Quote request submitted successfully!</p>
                         <p className="text-sm text-muted-foreground mt-1">
                           Our team will review your requirements and respond within 24 hours.
+                          Check your email for confirmation.
+                        </p>
+                      </div>
+                    </div>
+                  )}
+
+                  {mutation.isError && (
+                    <div className="mb-6 p-4 bg-destructive/10 border border-destructive/20 rounded-md flex items-start gap-3">
+                      <AlertCircle className="w-5 h-5 text-destructive flex-shrink-0 mt-0.5" />
+                      <div>
+                        <p className="font-semibold text-destructive">Failed to submit quote request</p>
+                        <p className="text-sm text-muted-foreground mt-1">
+                          Please try again or contact us directly by phone or email.
                         </p>
                       </div>
                     </div>
@@ -267,10 +285,10 @@ export default function Contact() {
                       type="submit" 
                       size="lg" 
                       className="w-full"
-                      disabled={isSubmitting}
+                      disabled={mutation.isPending}
                       data-testid="button-submit-quote"
                     >
-                      {isSubmitting ? "Submitting..." : "Submit Quote Request"}
+                      {mutation.isPending ? "Submitting..." : "Submit Quote Request"}
                     </Button>
 
                     <p className="text-sm text-muted-foreground text-center">

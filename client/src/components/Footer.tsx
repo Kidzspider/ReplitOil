@@ -108,12 +108,14 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <button 
-                  className="text-sm text-muted-foreground hover:text-foreground hover-elevate px-1 py-0.5 rounded-md"
+                <a 
+                  href="/api/catalog/download" 
+                  download
+                  className="text-sm text-muted-foreground hover:text-foreground hover-elevate px-1 py-0.5 rounded-md inline-block"
                   data-testid="link-footer-catalog"
                 >
                   Download Catalog
-                </button>
+                </a>
               </li>
             </ul>
           </div>
