@@ -1,0 +1,108 @@
+import type { Product } from "./schema";
+
+export const products: Product[] = [
+  {
+    id: "sesame-oil",
+    name: "Sesame Seed Oil",
+    slug: "sesame-oil",
+    description: "Premium cold-pressed sesame oil with rich, nutty flavor. Ideal for Asian cuisine, dressings, and finishing oils.",
+    image: "sesame",
+    specifications: {
+      packagingSizes: ["1L bottles", "5L containers", "200L drums", "Bulk tankers"],
+      minimumOrder: "500 liters",
+      certifications: ["ISO 22000", "HACCP", "Kosher"],
+      shelfLife: "18 months",
+    },
+  },
+  {
+    id: "soybean-oil",
+    name: "Soybean Oil",
+    slug: "soybean-oil",
+    description: "Refined soybean oil with neutral taste and high smoke point. Perfect for deep frying, baking, and food manufacturing.",
+    image: "soybean",
+    specifications: {
+      packagingSizes: ["1L bottles", "5L containers", "200L drums", "Bulk tankers"],
+      minimumOrder: "1000 liters",
+      certifications: ["ISO 22000", "HACCP", "Non-GMO"],
+      shelfLife: "24 months",
+    },
+  },
+  {
+    id: "sunflower-oil",
+    name: "Sunflower Oil",
+    slug: "sunflower-oil",
+    description: "High-quality refined sunflower oil from premium Ukrainian sunflower seeds. Versatile cooking oil with light flavor.",
+    image: "sunflower",
+    specifications: {
+      packagingSizes: ["1L bottles", "5L containers", "200L drums", "Bulk tankers", "Flexitanks"],
+      minimumOrder: "2000 liters",
+      certifications: ["ISO 22000", "HACCP", "RSPO"],
+      shelfLife: "24 months",
+    },
+  },
+  {
+    id: "olive-oil",
+    name: "Olive Oil",
+    slug: "olive-oil",
+    description: "Premium refined olive oil and extra virgin varieties. Sourced from Mediterranean partners for authentic quality.",
+    image: "olive",
+    specifications: {
+      packagingSizes: ["500ml bottles", "1L bottles", "5L containers", "200L drums"],
+      minimumOrder: "300 liters",
+      certifications: ["ISO 22000", "HACCP", "EU Organic"],
+      shelfLife: "18 months",
+    },
+  },
+  {
+    id: "palm-oil",
+    name: "Palm Oil",
+    slug: "palm-oil",
+    description: "Refined palm oil and fractions for food manufacturing. Sustainable sourcing with RSPO certification.",
+    image: "palm",
+    specifications: {
+      packagingSizes: ["5L containers", "25kg pails", "200L drums", "Bulk tankers"],
+      minimumOrder: "5000 kg",
+      certifications: ["ISO 22000", "HACCP", "RSPO Certified"],
+      shelfLife: "24 months",
+    },
+  },
+  {
+    id: "corn-oil",
+    name: "Corn Oil",
+    slug: "corn-oil",
+    description: "Refined corn oil with light color and mild flavor. Excellent for salad dressings, marinades, and light sautéing.",
+    image: "corn",
+    specifications: {
+      packagingSizes: ["1L bottles", "5L containers", "200L drums", "Bulk tankers"],
+      minimumOrder: "1000 liters",
+      certifications: ["ISO 22000", "HACCP", "Non-GMO"],
+      shelfLife: "18 months",
+    },
+  },
+  {
+    id: "grapeseed-oil",
+    name: "Grapeseed Oil",
+    slug: "grapeseed-oil",
+    description: "Premium grapeseed oil with high smoke point and light, clean taste. Popular for high-temperature cooking and cosmetics.",
+    image: "grapeseed",
+    specifications: {
+      packagingSizes: ["500ml bottles", "1L bottles", "5L containers", "200L drums"],
+      minimumOrder: "500 liters",
+      certifications: ["ISO 22000", "HACCP", "EU Organic"],
+      shelfLife: "12 months",
+    },
+  },
+  {
+    id: "canola-oil",
+    name: "Canola Oil",
+    slug: "canola-oil",
+    description: "Low-saturated fat canola oil with neutral flavor. Health-conscious choice for cooking and food production.",
+    image: "canola",
+    specifications: {
+      packagingSizes: ["1L bottles", "5L containers", "200L drums", "Bulk tankers", "Flexitanks"],
+      minimumOrder: "1000 liters",
+      certifications: ["ISO 22000", "HACCP", "Non-GMO", "Heart Healthy"],
+      shelfLife: "24 months",
+    },
+  },
+];
