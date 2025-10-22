@@ -1,0 +1,95 @@
+Create a professional B2B wholesale edible oil supplier website for VladsOil LLC. We are a leading bulk oil wholesaler based in Berdyansk, Ukraine, serving international customers with premium cooking oils.
+
+COMPANY INFORMATION:
+- Company Name: VladsOil LLC
+- Location: Berdyansk, Ukraine
+- Business Type: B2B Wholesale/Bulk Edible Oil Supplier
+- Target Audience: Food manufacturers, restaurants, retailers, distributors, import/export companies
+- Value Proposition: Quality branded products at affordable wholesale prices with excellent logistics services
+
+PRODUCTS TO FEATURE:
+- Sesame Seed Oil
+- Soybean Oil
+- Sunflower Oil (Bulk)
+- Olive Oil
+- Palm Oil
+- Corn Oil
+- Grapeseed Oil
+- Canola Oil
+
+REQUIRED PAGES & FEATURES:
+
+1. Homepage:
+- Professional hero section with tagline "Your Trusted Partner for Premium Bulk Edible Oils"
+- Featured products carousel
+- Company highlights (years in business, countries served, quality certifications)
+- Call-to-action buttons for quotes and catalog downloads
+- Trust indicators (certifications, partnerships, testimonials)
+
+2. Products Page:
+- Grid layout showing all oil types with high-quality images
+- Each product should have:
+  * Product specifications (packaging sizes, minimum order quantities)
+  * Quality standards/certifications
+  * "Request Quote" button
+  * Downloadable product data sheets
+
+3. About Us:
+- Company history and mission
+- Our commitment to quality
+- Warehouse and logistics capabilities
+- Team/leadership information
+- Quality certifications and standards
+
+4. Services:
+- Bulk supply capabilities
+- Custom packaging options
+- International shipping and logistics
+- Quality assurance processes
+- Payment terms and options
+
+5. Contact/Get Quote:
+- Quote request form with fields for:
+  * Company name, contact details
+  * Product interest (dropdown)
+  * Quantity needed
+  * Delivery location
+  * Additional requirements
+- Direct contact information
+- Office location with map
+- Response time commitment
+
+DESIGN REQUIREMENTS:
+- Professional, clean B2B design
+- Color scheme: Use blues and greens (trust and natural products)
+- Mobile-responsive
+- Fast loading
+- Professional product photography placeholders
+- Easy navigation menu
+- Sticky header with contact info
+
+TECHNICAL FEATURES:
+- Contact form with email notifications
+- Product catalog PDF download
+- Multi-language support ready (English primary, with option for Ukrainian/Russian)
+- SEO optimized for keywords like "bulk edible oil supplier," "wholesale cooking oil," "Ukraine oil exporter"
+- SSL secured
+- WhatsApp integration for quick inquiries
+
+CONTENT SECTIONS TO INCLUDE:
+- Why Choose VladsOil LLC (competitive advantages)
+- Shipping & Logistics information
+- Minimum order quantities
+- Quality certifications section
+- FAQ section covering common wholesale inquiries
+- Newsletter signup for price updates
+
+FOOTER ELEMENTS:
+- Quick links to all products
+- Contact information
+- Social media links
+- Certifications/badges
+- Terms & conditions, Privacy policy links
+- Copyright information
+
+Make the website professional, trustworthy, and focused on converting B2B inquiries. Include placeholder text that emphasizes quality, reliability, competitive pricing, and international shipping capabilities. The design should inspire confidence in potential wholesale buyers.
